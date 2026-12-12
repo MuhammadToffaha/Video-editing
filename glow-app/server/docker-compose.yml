@@ -1,0 +1,14 @@
+services:
+  glow:
+    build: .
+    restart: unless-stopped
+    ports: ["8080:8080"]
+    volumes: ["glow-data:/data"]
+    environment:
+      # Scene planner = Claude. Without a key the server still works with a simpler rule-based planner.
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      GLOW_RESOLUTION: ${GLOW_RESOLUTION:-4k}        # 4k = 2160x3840, 1080p = 1080x1920 (about 3x faster)
+      GLOW_APP_KEY: ${GLOW_APP_KEY:-}                # optional shared secret baked into the app (not an account)
+      GLOW_RETENTION_HOURS: ${GLOW_RETENTION_HOURS:-48}
+volumes:
+  glow-data:

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Glow Studio</string>
+    <string name="tagline">Pick your recorded video. We do the rest.</string>
+    <string name="pick_video">Choose video</string>
+    <string name="how_it_works">Your voice becomes a ready-to-post Glow video with stickers, captions and sound. No accounts, no settings.</string>
+
+    <string name="preparing">Preparing your video…</string>
+    <string name="uploading">Sending your video</string>
+    <string name="queued">Waiting for our studio</string>
+    <string name="queue_position">%1$d video(s) ahead of yours</string>
+    <string name="stage_checking">Checking your video</string>
+    <string name="stage_listening">Listening to your voice</string>
+    <string name="stage_planning">Planning the scenes</string>
+    <string name="stage_designing">Designing the video</string>
+    <string name="stage_finishing">Adding sound and finishing</string>
+    <string name="downloading">Downloading your video</string>
+    <string name="close_hint">You can close the app. We will notify you when it is ready.</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="done_title">Your video is ready</string>
+    <string name="saved_gallery">Saved to your gallery (Movies/Glow)</string>
+    <string name="share">Share</string>
+    <string name="new_video">New video</string>
+
+    <string name="failed_title">We could not finish this video</string>
+    <string name="retry">Try again</string>
+    <string name="err_no_audio">This video has no sound. Please record a video where you speak.</string>
+    <string name="err_no_speech">We could not hear any speech in this video.</string>
+    <string name="err_too_long">This video is too long. Please send a shorter one.</string>
+    <string name="err_too_short">This video is too short.</string>
+    <string name="err_unreadable">We could not read this video file.</string>
+    <string name="err_too_large">This video file is too large.</string>
+    <string name="err_rate">Too many videos today. Please try again tomorrow.</string>
+    <string name="err_busy">Our studio is full right now. Please try again in a few minutes.</string>
+    <string name="err_network">No connection. Check your internet and try again.</string>
+    <string name="err_expired">This video was removed from the server. Please send it again.</string>
+    <string name="err_server">Something went wrong on our side. Please try again.</string>
+
+    <string name="notif_channel_progress">Video progress</string>
+    <string name="notif_channel_done">Video ready</string>
+    <string name="notif_working">Making your Glow video…</string>
+    <string name="notif_done">Your Glow video is ready</string>
+    <string name="notif_done_text">Tap to watch and share it.</string>
+</resources>

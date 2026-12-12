@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">جلو ستوديو</string>
+    <string name="tagline">اختار الفيديو اللي سجلته، والباقي علينا.</string>
+    <string name="pick_video">اختار الفيديو</string>
+    <string name="how_it_works">صوتك بيتحول لفيديو جلو جاهز للنشر بملصقات وكابشن وصوت. من غير حسابات ومن غير إعدادات.</string>
+
+    <string name="preparing">بنجهز الفيديو…</string>
+    <string name="uploading">بنبعت الفيديو</string>
+    <string name="queued">في انتظار دورك في الاستوديو</string>
+    <string name="queue_position">قدامك %1$d فيديو</string>
+    <string name="stage_checking">بنفحص الفيديو</string>
+    <string name="stage_listening">بنسمع صوتك</string>
+    <string name="stage_planning">بنخطط المشاهد</string>
+    <string name="stage_designing">بنصمم الفيديو</string>
+    <string name="stage_finishing">بنضيف الصوت ونخلّص</string>
+    <string name="downloading">بننزل الفيديو</string>
+    <string name="close_hint">ممكن تقفل التطبيق. هنبعتلك إشعار أول ما يخلص.</string>
+    <string name="cancel">إلغاء</string>
+
+    <string name="done_title">الفيديو جاهز</string>
+    <string name="saved_gallery">اتحفظ في المعرض (Movies/Glow)</string>
+    <string name="share">مشاركة</string>
+    <string name="new_video">فيديو جديد</string>
+
+    <string name="failed_title">معرفناش نخلّص الفيديو ده</string>
+    <string name="retry">حاول تاني</string>
+    <string name="err_no_audio">الفيديو ده من غير صوت. سجل فيديو بتتكلم فيه.</string>
+    <string name="err_no_speech">مسمعناش كلام في الفيديو ده.</string>
+    <string name="err_too_long">الفيديو طويل أوي. ابعت فيديو أقصر.</string>
+    <string name="err_too_short">الفيديو قصير أوي.</string>
+    <string name="err_unreadable">معرفناش نقرأ ملف الفيديو.</string>
+    <string name="err_too_large">ملف الفيديو كبير أوي.</string>
+    <string name="err_rate">وصلت للحد الأقصى النهارده. جرّب بكرة.</string>
+    <string name="err_busy">الاستوديو مشغول دلوقتي. جرّب كمان شوية.</string>
+    <string name="err_network">مفيش اتصال. اتأكد من الإنترنت وحاول تاني.</string>
+    <string name="err_expired">الفيديو اتمسح من السيرفر. ابعته تاني.</string>
+    <string name="err_server">حصلت مشكلة عندنا. حاول تاني.</string>
+
+    <string name="notif_channel_progress">تقدم الفيديو</string>
+    <string name="notif_channel_done">الفيديو جاهز</string>
+    <string name="notif_working">بنعمل فيديو جلو بتاعك…</string>
+    <string name="notif_done">فيديو جلو بتاعك جاهز</string>
+    <string name="notif_done_text">اضغط عشان تشوفه وتشاركه.</string>
+</resources>
