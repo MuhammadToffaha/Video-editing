@@ -70,8 +70,7 @@ Needs JDK 17+ and the Android SDK (platform 34, build-tools 34.0.0).
 
 ## Status / honesty notes
 * Verified here: the full server pipeline end-to-end (upload → finished 1080p mp4, rules planner), the planner/scene
-  generator unit tests, API behaviour.
+  generator unit tests, API behaviour, and `./gradlew assembleDebug` (the debug APK compiles against API 34).
 * **Not verified here:** the Claude planner against the live API (no key in the sandbox; its validation and fallback are
-  unit-tested), the Docker image build (no Docker daemon in the sandbox), and the Android app compile/run (the Android SDK
-  license step was not permitted in the sandbox, so the sources are unbuilt and untested on a device).
+  unit-tested), the Docker image build (no Docker daemon in the sandbox), and running the app on a device/emulator.
 * The visuals only illustrate what was said; the planner is instructed (and checked) not to add numbers or claims.
